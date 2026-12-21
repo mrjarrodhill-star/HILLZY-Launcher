@@ -1,2 +1,2 @@
-launcher 8f2084649917d811cf82f8c7b5cbb90f6692d837
-destine-too|Destine Too|mrjarrodhill-star/DestineToo-Builds|Destine Too.exe|Destiny-style co-op with your friends
+launcher a99e41688df4ef72cd61301dbbeea41b87ca0405
+destine-too|Destine Too|mrjarrodhill-star/DestineToo-Builds|Destine Too.exe|Destiny-style co-op with your friends|Hillzy Dev Games
